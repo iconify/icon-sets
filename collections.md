@@ -64,7 +64,7 @@
 * File: [json/line-md.json](json/line-md.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Solar
-* Number of icons: 9576
+* Number of icons: 10152
 * Author: 480 Design
 * URL: https://www.figma.com/community/file/1166831539721848736
 * License: CC BY 4.0
@@ -74,12 +74,12 @@
 * File: [json/solar.json](json/solar.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Tabler Icons
-* Number of icons: 6563
+* Number of icons: 6581
 * Author: Paweł Kuna
 * URL: https://github.com/tabler/tabler-icons
 * License: MIT
 * License URL: https://github.com/tabler/tabler-icons/blob/master/LICENSE
-* Version: 3.53.0
+* Version: 3.54.0
 * Palette: Colorless
 * Icon set prefix: `tabler`
 * File: [json/tabler.json](json/tabler.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -104,7 +104,7 @@
 * File: [json/coolicons.json](json/coolicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Iconaut
-* Number of icons: 6720
+* Number of icons: 6824
 * Author: Iconaut
 * URL: https://github.com/iconaut-design/icons
 * License: MIT
@@ -135,7 +135,7 @@
 * File: [json/mingcute.json](json/mingcute.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Keyline Icons
-* Number of icons: 19040
+* Number of icons: 19432
 * Author: Keyline Icons
 * URL: https://github.com/keyline-icons/keyline-icons
 * License: MIT
@@ -228,7 +228,7 @@
 * File: [json/iconoir.json](json/iconoir.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Lucide
-* Number of icons: 2140
+* Number of icons: 2151
 * Author: Lucide Contributors
 * URL: https://github.com/lucide-icons/lucide
 * License: ISC
@@ -238,7 +238,7 @@
 * File: [json/lucide.json](json/lucide.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Lucide Extended
-* Number of icons: 3005
+* Number of icons: 3069
 * Author: Applifted
 * URL: https://github.com/applifted/lucide-extended
 * License: ISC
@@ -616,6 +616,16 @@
 * Icon set prefix: `uix-solid`
 * File: [json/uix-solid.json](json/uix-solid.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
+## Kineticons
+* Number of icons: 8550
+* Author: Waseem Anjum
+* URL: https://github.com/fabwaseem/kineticons
+* License: MIT
+* License URL: https://github.com/fabwaseem/kineticons/blob/main/LICENSE
+* Palette: Colorless
+* Icon set prefix: `kineticons`
+* File: [json/kineticons.json](json/kineticons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
 ## with icons
 * Number of icons: 7000
 * Author: Evergrow
@@ -685,6 +695,26 @@
 * Palette: Colorless
 * Icon set prefix: `streamline-sharp`
 * File: [json/streamline-sharp.json](json/streamline-sharp.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## Kubai Line
+* Number of icons: 1438
+* Author: Kubai087
+* URL: https://github.com/kubai087/kubai-icons
+* License: MIT
+* License URL: https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS
+* Palette: Colorless
+* Icon set prefix: `kubai-line`
+* File: [json/kubai-line.json](json/kubai-line.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## Kubai Two-tone
+* Number of icons: 802
+* Author: Kubai087
+* URL: https://github.com/kubai087/kubai-icons
+* License: MIT
+* License URL: https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS
+* Palette: Colorless
+* Icon set prefix: `kubai-duotone`
+* File: [json/kubai-duotone.json](json/kubai-duotone.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Mage Icons
 * Number of icons: 1042
@@ -1165,7 +1195,7 @@
 * File: [json/uiw.json](json/uiw.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## CodeX Icons
-* Number of icons: 212
+* Number of icons: 216
 * Author: CodeX
 * URL: https://github.com/davidabou/icons
 * License: MIT
@@ -1699,7 +1729,7 @@
 * File: [json/codicon.json](json/codicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Material Icon Theme
-* Number of icons: 910
+* Number of icons: 911
 * Author: Material Extensions
 * URL: https://github.com/material-extensions/vscode-material-icon-theme
 * License: MIT
@@ -1719,7 +1749,7 @@
 * File: [json/file-icons.json](json/file-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon
-* Number of icons: 1171
+* Number of icons: 1175
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1729,7 +1759,7 @@
 * File: [json/devicon.json](json/devicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon Plain
-* Number of icons: 843
+* Number of icons: 846
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1787,12 +1817,12 @@
 * File: [json/unjs.json](json/unjs.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Simple Icons
-* Number of icons: 3472
+* Number of icons: 3476
 * Author: Simple Icons Collaborators
 * URL: https://github.com/simple-icons/simple-icons
 * License: CC0 1.0
 * License URL: https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md
-* Version: 16.38.1
+* Version: 16.39.0
 * Palette: Colorless
 * Icon set prefix: `simple-icons`
 * File: [json/simple-icons.json](json/simple-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -2090,7 +2120,7 @@
 * File: [json/streamline-emojis.json](json/streamline-emojis.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Pinhead Map Icons
-* Number of icons: 2870
+* Number of icons: 2878
 * Author: Quincy Morgan
 * URL: https://github.com/waysidemapping/pinhead
 * License: CC0
@@ -2370,6 +2400,16 @@
 * Palette: Colorless
 * Icon set prefix: `ginetex`
 * File: [json/ginetex.json](json/ginetex.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## Esoteric Icons
+* Number of icons: 64
+* Author: Rosmaryn
+* URL: https://github.com/Rosmaryn-Dev/esoteric-icons
+* License: CC BY 4.0
+* License URL: https://creativecommons.org/licenses/by/4.0/
+* Palette: Colorless
+* Icon set prefix: `esoteric`
+* File: [json/esoteric.json](json/esoteric.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## EVicons
 * Number of icons: 92

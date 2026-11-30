@@ -2,7 +2,7 @@
 	"prefix": "codex",
 	"info": {
 		"name": "CodeX Icons",
-		"total": 212,
+		"total": 216,
 		"author": {
 			"name": "CodeX",
 			"url": "https://github.com/davidabou/icons"
@@ -27,7 +27,7 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1794899160,
+	"lastModified": 1796022702,
 	"icons": {
 		"activity": {
 			"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 12h3l2-5l4 10l2-5h3\"/>"
@@ -272,6 +272,9 @@
 		"film": {
 			"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17.74 7.8L5.7 11.3l-.63-1.68c-.21-.77.21-1.54.91-1.75l9.45-2.8c.77-.21 1.54.21 1.75.91Zm-9.8-.49l2.17 2.73m2.17-4.06l2.17 2.8M5.7 11.3h12.6v5.6a1.4 1.4 0 0 1-1.4 1.4H7.1a1.4 1.4 0 0 1-1.4-1.4Z\"/>"
 		},
+		"filmstrip": {
+			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect width=\"14\" height=\"14\" x=\"5\" y=\"5\" rx=\"4\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 5v14m6-14v14M5 10h4m-4 4h4m6-4h4m-4 4h4\"/></g>"
+		},
 		"filter": {
 			"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 8.5A3.5 3.5 0 0 1 8.5 5h7A3.5 3.5 0 0 1 19 8.5v.17c0 .83-.33 1.63-.92 2.21l-3.49 3.49c-.38.38-.59.89-.59 1.42V18c0 .55-.45 1-1 1h-2c-.55 0-1-.45-1-1v-2.21c0-.53-.21-1.04-.59-1.42l-3.49-3.49C5.33 10.3 5 9.5 5 8.67z\"/>"
 		},
@@ -356,6 +359,9 @@
 		"info": {
 			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect width=\"14\" height=\"14\" x=\"5\" y=\"5\" rx=\"4\"/><path stroke-linecap=\"round\" d=\"M12 12v3m0-6.02v.01\"/></g>"
 		},
+		"inspect": {
+			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"round\" stroke-width=\"2\"><path stroke-linecap=\"round\" d=\"M5 9.5V9a4 4 0 0 1 4-4h.5m5 0h.5a4 4 0 0 1 4 4v.5M9.5 19H9a4 4 0 0 1-4-4v-.5\"/><path fill=\"currentColor\" d=\"M12.48 13.18q-.48-1.18.7-.7l4.89 1.94q1.18.48 0 .97l-1.15.47q-.74.32-1.06 1.06l-.47 1.15q-.49 1.18-.97 0Z\"/></g>"
+		},
 		"instagram": {
 			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect width=\"14\" height=\"14\" x=\"5\" y=\"5\" rx=\"4\"/><path stroke-linecap=\"round\" d=\"M15.9 8.1v.01\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></g>"
 		},
@@ -406,6 +412,9 @@
 		},
 		"mail": {
 			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect width=\"14\" height=\"11\" x=\"5\" y=\"6.5\" rx=\"3.5\"/><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"m8.4 9.75l2.68 1.88c.55.38 1.29.38 1.84 0l2.68-1.88\"/></g>"
+		},
+		"mail-open": {
+			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 19h3.5a3.5 3.5 0 0 0 3.5-3.5v-3.47a2 2 0 0 0-.84-1.63l-5.29-3.78a1.5 1.5 0 0 0-1.74 0L5.84 10.4A2 2 0 0 0 5 12.03v3.47A3.5 3.5 0 0 0 8.5 19z\"/><path d=\"m8.4 12.75l2.87 2.19a1.2 1.2 0 0 0 1.46 0l2.87-2.19\"/></g>"
 		},
 		"marker": {
 			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"m11.354 9.318l1.414-1.414a2 2 0 1 1 2.828 2.828l-1.414 1.414m-2.828-2.828l-3.387 3.386a4 4 0 0 0-1.094 2.044l-.175.877a1 1 0 0 0 1.177 1.177l.877-.175a4 4 0 0 0 2.044-1.094l3.386-3.387m-2.828-2.828l2.828 2.828\"/><path stroke-linecap=\"round\" d=\"M15 17h4\"/></g>"
@@ -487,6 +496,9 @@
 		},
 		"quote": {
 			"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M10 10.818H9c-.198 0-.391-.053-.556-.153a.93.93 0 0 1-.368-.408a.83.83 0 0 1-.057-.525a.9.9 0 0 1 .274-.466c.14-.127.318-.213.512-.249c.194-.035.395-.017.578.052a1 1 0 0 1 .448.335c.11.15.169.325.169.505v2.273c0 .482-.21.944-.586 1.285A2.1 2.1 0 0 1 8 14m8-3.182h-1c-.198 0-.391-.053-.556-.153a.93.93 0 0 1-.368-.408a.83.83 0 0 1-.057-.525a.9.9 0 0 1 .274-.466c.14-.127.318-.213.512-.249c.194-.035.395-.017.578.052a1 1 0 0 1 .449.335a.85.85 0 0 1 .168.505v2.273c0 .482-.21.944-.586 1.285A2.1 2.1 0 0 1 14 14\"/>"
+		},
+		"record": {
+			"body": "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"currentColor\"/></g>"
 		},
 		"redo": {
 			"body": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M14.667 13.667L18 10.333L14.667 7M18 10.333H8.833a3.333 3.333 0 0 0 0 6.667h.834\"/>"

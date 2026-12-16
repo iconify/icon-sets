@@ -74,12 +74,12 @@
 * File: [json/solar.json](json/solar.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Tabler Icons
-* Number of icons: 6952
+* Number of icons: 6991
 * Author: Paweł Kuna
 * URL: https://github.com/tabler/tabler-icons
 * License: MIT
 * License URL: https://github.com/tabler/tabler-icons/blob/master/LICENSE
-* Version: 3.58.0
+* Version: 3.59.0
 * Palette: Colorless
 * Icon set prefix: `tabler`
 * File: [json/tabler.json](json/tabler.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -104,7 +104,7 @@
 * File: [json/coolicons.json](json/coolicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Iconaut
-* Number of icons: 7236
+* Number of icons: 7472
 * Author: Iconaut
 * URL: https://github.com/iconaut-design/icons
 * License: MIT
@@ -135,7 +135,7 @@
 * File: [json/mingcute.json](json/mingcute.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Keyline Icons
-* Number of icons: 20408
+* Number of icons: 21168
 * Author: Keyline Icons
 * URL: https://github.com/keyline-icons/keyline-icons
 * License: MIT
@@ -228,7 +228,7 @@
 * File: [json/iconoir.json](json/iconoir.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Lucide
-* Number of icons: 2184
+* Number of icons: 2198
 * Author: Lucide Contributors
 * URL: https://github.com/lucide-icons/lucide
 * License: ISC
@@ -263,7 +263,7 @@
 * URL: https://github.com/Iconscout/unicons
 * License: Apache 2.0
 * License URL: https://github.com/Iconscout/unicons/blob/master/LICENSE
-* Version: 4.2.0
+* Version: 4.3.1
 * Palette: Colorless
 * Icon set prefix: `uil`
 * File: [json/uil.json](json/uil.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -476,7 +476,7 @@
 * URL: https://github.com/Iconscout/unicons
 * License: Apache 2.0
 * License URL: https://github.com/Iconscout/unicons/blob/master/LICENSE
-* Version: 4.2.0
+* Version: 4.3.1
 * Palette: Colorless
 * Icon set prefix: `uim`
 * File: [json/uim.json](json/uim.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -487,7 +487,7 @@
 * URL: https://github.com/Iconscout/unicons
 * License: Apache 2.0
 * License URL: https://github.com/Iconscout/unicons/blob/master/LICENSE
-* Version: 4.2.0
+* Version: 4.3.1
 * Palette: Colorless
 * Icon set prefix: `uit`
 * File: [json/uit.json](json/uit.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -498,7 +498,7 @@
 * URL: https://github.com/Iconscout/unicons
 * License: Apache 2.0
 * License URL: https://github.com/Iconscout/unicons/blob/master/LICENSE
-* Version: 4.2.0
+* Version: 4.3.1
 * Palette: Colorless
 * Icon set prefix: `uis`
 * File: [json/uis.json](json/uis.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -627,7 +627,7 @@
 * File: [json/kineticons.json](json/kineticons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons
-* Number of icons: 7000
+* Number of icons: 8400
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -697,7 +697,7 @@
 * File: [json/streamline-sharp.json](json/streamline-sharp.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Kubai Line
-* Number of icons: 1444
+* Number of icons: 1450
 * Author: Kubai087
 * URL: https://github.com/kubai087/kubai-icons
 * License: MIT
@@ -707,7 +707,7 @@
 * File: [json/kubai-line.json](json/kubai-line.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Kubai Two-tone
-* Number of icons: 808
+* Number of icons: 814
 * Author: Kubai087
 * URL: https://github.com/kubai087/kubai-icons
 * License: MIT
@@ -1457,7 +1457,7 @@
 * File: [json/streamline-stickies-color.json](json/streamline-stickies-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Suite
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1467,7 +1467,7 @@
 * File: [json/withicons-suite.json](json/withicons-suite.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Skeuo
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1477,7 +1477,7 @@
 * File: [json/withicons-skeuo.json](json/withicons-skeuo.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Sticker
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1487,7 +1487,7 @@
 * File: [json/withicons-sticker.json](json/withicons-sticker.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Pastel
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1497,7 +1497,7 @@
 * File: [json/withicons-pastel.json](json/withicons-pastel.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Plush
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1507,7 +1507,7 @@
 * File: [json/withicons-plush.json](json/withicons-plush.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Coquette
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1517,7 +1517,7 @@
 * File: [json/withicons-coquette.json](json/withicons-coquette.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Anime
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1527,7 +1527,7 @@
 * File: [json/withicons-anime.json](json/withicons-anime.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Gothic
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1537,7 +1537,7 @@
 * File: [json/withicons-gothic.json](json/withicons-gothic.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Bauhaus
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1547,7 +1547,7 @@
 * File: [json/withicons-bauhaus.json](json/withicons-bauhaus.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Glass
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1557,7 +1557,7 @@
 * File: [json/withicons-glass.json](json/withicons-glass.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Kawaii
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1567,7 +1567,7 @@
 * File: [json/withicons-kawaii.json](json/withicons-kawaii.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Luxe
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1577,7 +1577,7 @@
 * File: [json/withicons-luxe.json](json/withicons-luxe.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Retro
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1587,7 +1587,7 @@
 * File: [json/withicons-retro.json](json/withicons-retro.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Bento
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1597,7 +1597,7 @@
 * File: [json/withicons-bento.json](json/withicons-bento.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Brutal
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1607,7 +1607,7 @@
 * File: [json/withicons-brutal.json](json/withicons-brutal.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Chrome
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1617,7 +1617,7 @@
 * File: [json/withicons-chrome.json](json/withicons-chrome.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Clay
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1627,7 +1627,7 @@
 * File: [json/withicons-clay.json](json/withicons-clay.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Liquid
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -1707,7 +1707,7 @@
 * File: [json/marketeq.json](json/marketeq.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## VSCode Icons
-* Number of icons: 1795
+* Number of icons: 1794
 * Author: Roberto Huertas
 * URL: https://github.com/vscode-icons/vscode-icons
 * License: MIT
@@ -1749,7 +1749,7 @@
 * File: [json/file-icons.json](json/file-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon
-* Number of icons: 1234
+* Number of icons: 1237
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1759,7 +1759,7 @@
 * File: [json/devicon.json](json/devicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon Plain
-* Number of icons: 881
+* Number of icons: 884
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1789,7 +1789,7 @@
 * File: [json/skill-icons.json](json/skill-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Google Cloud Icons
-* Number of icons: 214
+* Number of icons: 221
 * Author: Google Cloud
 * License: Apache 2.0
 * License URL: https://www.apache.org/licenses/LICENSE-2.0
@@ -1798,7 +1798,7 @@
 * File: [json/gcp.json](json/gcp.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Kubernetes Icons
-* Number of icons: 38
+* Number of icons: 41
 * Author: The Kubernetes Authors
 * URL: https://kubernetes.io
 * License: Apache 2.0
@@ -1892,7 +1892,7 @@
 * File: [json/nonicons.json](json/nonicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## theSVG
-* Number of icons: 3849
+* Number of icons: 3852
 * Author: thesvg.org
 * URL: https://github.com/glincker/thesvg
 * License: MIT
@@ -1902,7 +1902,7 @@
 * File: [json/thesvg.json](json/thesvg.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## theSVG Color
-* Number of icons: 5391
+* Number of icons: 5413
 * Author: thesvg.org
 * URL: https://github.com/glincker/thesvg
 * License: MIT
@@ -1912,7 +1912,7 @@
 * File: [json/thesvg-color.json](json/thesvg-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## selfh.st/icons
-* Number of icons: 7588
+* Number of icons: 7632
 * Author: selfh.st
 * URL: https://github.com/selfhst/icons
 * License: CC BY 4.0
@@ -1922,7 +1922,7 @@
 * File: [json/selfhst.json](json/selfhst.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Custom Brand Icons
-* Number of icons: 1884
+* Number of icons: 1886
 * Author: Emanuele
 * URL: https://github.com/elax46/custom-brand-icons
 * License: MIT
@@ -1996,7 +1996,7 @@
 * File: [json/cryptocurrency-color.json](json/cryptocurrency-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## OpenMoji
-* Number of icons: 4550
+* Number of icons: 4551
 * Author: OpenMoji
 * URL: https://github.com/hfg-gmuend/openmoji
 * License: CC BY-SA 4.0
@@ -2120,7 +2120,7 @@
 * File: [json/streamline-emojis.json](json/streamline-emojis.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Pinhead Map Icons
-* Number of icons: 2953
+* Number of icons: 2957
 * Author: Quincy Morgan
 * URL: https://github.com/waysidemapping/pinhead
 * License: CC0
@@ -2259,7 +2259,7 @@
 * File: [json/cif.json](json/cif.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Halloween
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2269,7 +2269,7 @@
 * File: [json/withicons-halloween.json](json/withicons-halloween.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Christmas
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2279,7 +2279,7 @@
 * File: [json/withicons-christmas.json](json/withicons-christmas.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Cunar
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2289,7 +2289,7 @@
 * File: [json/withicons-lunar.json](json/withicons-lunar.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Rangoli
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2299,7 +2299,7 @@
 * File: [json/withicons-rangoli.json](json/withicons-rangoli.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Utsav
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2309,7 +2309,7 @@
 * File: [json/withicons-utsav.json](json/withicons-utsav.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Valentine
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2319,7 +2319,7 @@
 * File: [json/withicons-valentine.json](json/withicons-valentine.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Dock
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT
@@ -2422,7 +2422,7 @@
 * File: [json/evicons.json](json/evicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Arcticons
-* Number of icons: 15456
+* Number of icons: 16005
 * Author: Donnnno
 * URL: https://github.com/Arcticons-Team/Arcticons
 * License: CC BY-SA 4.0
@@ -2453,7 +2453,7 @@
 * File: [json/streamline-memes.json](json/streamline-memes.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons Soft 3D
-* Number of icons: 1000
+* Number of icons: 1200
 * Author: Evergrow
 * URL: https://github.com/withevergrow/withicons
 * License: MIT

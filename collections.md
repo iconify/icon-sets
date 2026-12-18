@@ -103,6 +103,16 @@
 * Icon set prefix: `coolicons`
 * File: [json/coolicons.json](json/coolicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
+## Nodo Icons
+* Number of icons: 5000
+* Author: Nodo Icons
+* URL: https://github.com/NodoIcons/nodoicons
+* License: MIT
+* License URL: https://github.com/NodoIcons/nodoicons/blob/main/LICENSE
+* Palette: Colorless
+* Icon set prefix: `nodo`
+* File: [json/nodo.json](json/nodo.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
 ## Iconaut
 * Number of icons: 7472
 * Author: Iconaut
@@ -135,7 +145,7 @@
 * File: [json/mingcute.json](json/mingcute.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Keyline Icons
-* Number of icons: 21168
+* Number of icons: 21616
 * Author: Keyline Icons
 * URL: https://github.com/keyline-icons/keyline-icons
 * License: MIT
@@ -228,7 +238,7 @@
 * File: [json/iconoir.json](json/iconoir.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Lucide
-* Number of icons: 2198
+* Number of icons: 2199
 * Author: Lucide Contributors
 * URL: https://github.com/lucide-icons/lucide
 * License: ISC
@@ -256,6 +266,16 @@
 * Palette: Colorless
 * Icon set prefix: `lucide-lab`
 * File: [json/lucide-lab.json](json/lucide-lab.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## Biskit
+* Number of icons: 1361
+* Author: Nikita Alekseiev
+* URL: https://github.com/alekseevnn/biskit-icons
+* License: MIT
+* License URL: https://github.com/alekseevnn/biskit-icons/blob/main/LICENSE
+* Palette: Colorless
+* Icon set prefix: `biskit`
+* File: [json/biskit.json](json/biskit.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Unicons
 * Number of icons: 1215
@@ -326,7 +346,7 @@
 * URL: https://github.com/praveenjuge/vadivam
 * License: MIT
 * License URL: https://github.com/praveenjuge/vadivam/blob/main/LICENSE
-* Version: 0.0.83
+* Version: 0.0.84
 * Palette: Colorless
 * Icon set prefix: `vadivam`
 * File: [json/vadivam.json](json/vadivam.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -726,6 +746,15 @@
 * Icon set prefix: `mage`
 * File: [json/mage.json](json/mage.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
+## Pikaicons
+* Number of icons: 997
+* Author: Pikaicons
+* URL: https://pikaicons.com
+* License: MIT
+* Palette: Colorless
+* Icon set prefix: `pikaicons`
+* File: [json/pikaicons.json](json/pikaicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
 ## Stash Icons
 * Number of icons: 982
 * Author: Pingback LLC
@@ -843,7 +872,7 @@
 * Author: IBM
 * URL: https://github.com/carbon-design-system/carbon/tree/main/packages/icons
 * License: Apache 2.0
-* Version: 11.93.0
+* Version: 11.94.0
 * Palette: Colorless
 * Icon set prefix: `carbon`
 * File: [json/carbon.json](json/carbon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -1132,7 +1161,7 @@
 * File: [json/ix.json](json/ix.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Octicons
-* Number of icons: 782
+* Number of icons: 784
 * Author: GitHub
 * URL: https://github.com/primer/octicons/
 * License: MIT
@@ -1749,7 +1778,7 @@
 * File: [json/file-icons.json](json/file-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon
-* Number of icons: 1237
+* Number of icons: 1244
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1759,7 +1788,7 @@
 * File: [json/devicon.json](json/devicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon Plain
-* Number of icons: 884
+* Number of icons: 891
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1902,7 +1931,7 @@
 * File: [json/thesvg.json](json/thesvg.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## theSVG Color
-* Number of icons: 5413
+* Number of icons: 5414
 * Author: thesvg.org
 * URL: https://github.com/glincker/thesvg
 * License: MIT
@@ -1912,7 +1941,7 @@
 * File: [json/thesvg-color.json](json/thesvg-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## selfh.st/icons
-* Number of icons: 7632
+* Number of icons: 7692
 * Author: selfh.st
 * URL: https://github.com/selfhst/icons
 * License: CC BY 4.0
@@ -2221,7 +2250,7 @@
 * URL: https://github.com/lipis/flag-icons
 * License: MIT
 * License URL: https://github.com/lipis/flag-icons/blob/main/LICENSE
-* Version: 7.8.0
+* Version: 7.9.0
 * Palette: Colorful
 * Icon set prefix: `flag`
 * File: [json/flag.json](json/flag.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))

@@ -74,12 +74,12 @@
 * File: [json/solar.json](json/solar.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Tabler Icons
-* Number of icons: 6991
+* Number of icons: 7009
 * Author: Paweł Kuna
 * URL: https://github.com/tabler/tabler-icons
 * License: MIT
 * License URL: https://github.com/tabler/tabler-icons/blob/master/LICENSE
-* Version: 3.59.0
+* Version: 3.60.0
 * Palette: Colorless
 * Icon set prefix: `tabler`
 * File: [json/tabler.json](json/tabler.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
@@ -113,8 +113,18 @@
 * Icon set prefix: `nodo`
 * File: [json/nodo.json](json/nodo.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
+## QingIcon
+* Number of icons: 3966
+* Author: Asorn
+* URL: https://github.com/asorn/qingicon-open
+* License: Apache 2.0
+* License URL: https://github.com/asorn/qingicon-open/blob/main/LICENSE
+* Palette: Colorless
+* Icon set prefix: `qingicon`
+* File: [json/qingicon.json](json/qingicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
 ## Iconaut
-* Number of icons: 7472
+* Number of icons: 7572
 * Author: Iconaut
 * URL: https://github.com/iconaut-design/icons
 * License: MIT
@@ -645,6 +655,16 @@
 * Palette: Colorless
 * Icon set prefix: `kineticons`
 * File: [json/kineticons.json](json/kineticons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## FM Icons
+* Number of icons: 7146
+* Author: Prashant Sharma
+* URL: https://github.com/Kakahaja07/fmicon
+* License: CC BY 4.0
+* License URL: https://github.com/Kakahaja07/fmicon#licence
+* Palette: Colorless
+* Icon set prefix: `fmicon`
+* File: [json/fmicon.json](json/fmicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## with icons
 * Number of icons: 8400
@@ -1665,6 +1685,16 @@
 * Icon set prefix: `withicons-liquid`
 * File: [json/withicons-liquid.json](json/withicons-liquid.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
+## FM Icons Color
+* Number of icons: 3063
+* Author: Prashant Sharma
+* URL: https://github.com/Kakahaja07/fmicon
+* License: CC BY 4.0
+* License URL: https://github.com/Kakahaja07/fmicon#licence
+* Palette: Colorful
+* Icon set prefix: `fmicon-color`
+* File: [json/fmicon-color.json](json/fmicon-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
 ## Fluent UI System Color Icons
 * Number of icons: 890
 * Author: Microsoft Corporation
@@ -1736,7 +1766,7 @@
 * File: [json/marketeq.json](json/marketeq.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## VSCode Icons
-* Number of icons: 1794
+* Number of icons: 1796
 * Author: Roberto Huertas
 * URL: https://github.com/vscode-icons/vscode-icons
 * License: MIT
@@ -1778,7 +1808,7 @@
 * File: [json/file-icons.json](json/file-icons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon
-* Number of icons: 1244
+* Number of icons: 1266
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1788,7 +1818,7 @@
 * File: [json/devicon.json](json/devicon.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Devicon Plain
-* Number of icons: 891
+* Number of icons: 904
 * Author: konpa
 * URL: https://github.com/devicons/devicon/tree/master
 * License: MIT
@@ -1921,7 +1951,7 @@
 * File: [json/nonicons.json](json/nonicons.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## theSVG
-* Number of icons: 3852
+* Number of icons: 3853
 * Author: thesvg.org
 * URL: https://github.com/glincker/thesvg
 * License: MIT
@@ -1931,7 +1961,7 @@
 * File: [json/thesvg.json](json/thesvg.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## theSVG Color
-* Number of icons: 5414
+* Number of icons: 5420
 * Author: thesvg.org
 * URL: https://github.com/glincker/thesvg
 * License: MIT
@@ -1941,7 +1971,7 @@
 * File: [json/thesvg-color.json](json/thesvg-color.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## selfh.st/icons
-* Number of icons: 7692
+* Number of icons: 7693
 * Author: selfh.st
 * URL: https://github.com/selfhst/icons
 * License: CC BY 4.0
@@ -2419,6 +2449,16 @@
 * Palette: Colorless
 * Icon set prefix: `covid`
 * File: [json/covid.json](json/covid.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
+
+## Siunta Icons
+* Number of icons: 153
+* Author: Kokybiška svetainė
+* URL: https://github.com/ello-lithuania/siunta-icons
+* License: MIT
+* License URL: https://github.com/ello-lithuania/siunta-icons/blob/main/LICENSE
+* Palette: Colorless
+* Icon set prefix: `siunta`
+* File: [json/siunta.json](json/siunta.json) ([in IconifyJSON format](https://docs.iconify.design/types/iconify-json.html))
 
 ## Ginetex Care Symbols
 * Number of icons: 50
